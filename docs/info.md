@@ -1,29 +1,38 @@
+# 4-Bit ALU
+
 ## How it works
 
-This project implements a 4-bit combinational Arithmetic Logic Unit (`tt_um_dharmjasnai_alu`) on TinyTapeout. It accepts two 4-bit operands (`A = ui_in[3:0]`, `B = ui_in[7:4]`) and a 3-bit operation select opcode (`S = uio_in[2:0]`), producing a 4-bit result `F = uo_out[3:0]` along with three status flags:
+This project implements a combinational 4-bit Arithmetic Logic Unit (ALU).
 
-* **Z (`uo_out[4]`)**: Zero flag, asserted high (`1`) when `F == 4'b0000`.
-* **C (`uo_out[5]`)**: Carry-out for addition/increment (`000`, `011`) or borrow indicator for subtraction/decrement (`001`, `010`).
-* **V (`uo_out[6]`)**: Signed two's-complement overflow flag for arithmetic operations.
+It takes two 4-bit inputs A and B and a 3-bit opcode to select one of eight operations.
 
-| Opcode `S[2:0]` | Operation | Expression | Flags Updated |
-| :--- | :--- | :--- | :--- |
-| `000` | Addition | `A + B` | `Z`, `C`, `V` |
-| `001` | Subtraction | `A - B` | `Z`, `C` (Borrow), `V` |
-| `010` | Decrement | `A - 1` | `Z`, `C` (Borrow), `V` |
-| `011` | Increment | `A + 1` | `Z`, `C`, `V` |
-| `100` | Bitwise AND | `A & B` | `Z` |
-| `101` | Bitwise OR | `A \| B` | `Z` |
-| `110` | Bitwise NOT | `~A` | `Z` |
-| `111` | Bitwise XOR | `A ^ B` | `Z` |
+## Operations
+
+| Opcode | Operation |
+|---|---|
+| 000 | Addition |
+| 001 | Subtraction |
+| 010 | Decrement A |
+| 011 | Increment A |
+| 100 | Bitwise AND |
+| 101 | Bitwise OR |
+| 110 | Bitwise NOT A |
+| 111 | Bitwise XOR |
+
+## Output Flags
+
+- Z: Set when the result is zero.
+- C: Carry, borrow, or boundary indication depending on the operation.
+- V: Signed arithmetic overflow.
 
 ## How to test
 
-1. Drive operand `A` on `ui_in[3:0]` and operand `B` on `ui_in[7:4]`.
-2. Configure bidirectional pins `uio[2:0]` as inputs and apply the 3-bit opcode `S[2:0]`.
-3. Read the 4-bit result `F` on `uo_out[3:0]` and status flags `Z`, `C`, `V` on `uo_out[4]`, `uo_out[5]`, and `uo_out[6]`.
-4. An exhaustive Cocotb testbench (`test/test.py`) verifies all $8 \times 16 \times 16 = 2,048$ input combinations.
+1. Apply operand A to `ui_in[3:0]`.
+2. Apply operand B to `ui_in[7:4]`.
+3. Apply the opcode to `uio_in[2:0]`.
+4. Observe the result on `uo_out[3:0]`.
+5. Observe flags Z, C and V on `uo_out[4]`, `uo_out[5]` and `uo_out[6]`.
 
 ## External hardware
 
-None required; can be driven directly via the TinyTapeout demo board DIP switches/RP2040 microcontroller and observed on the onboard LEDs or logic analyzer.
+No external hardware is required for simulation. The design can be tested using the TinyTapeout flow and its supported demo board.

@@ -1,0 +1,685 @@
+
+Cell sg13cmos5l_fill_2 (0) disconnected node: VDD
+Cell sg13cmos5l_fill_2 (0) disconnected node: VSS
+Cell sg13cmos5l_fill_2 (1) disconnected node: VDD
+Cell sg13cmos5l_fill_2 (1) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_fill_2               |Circuit 2: sg13cmos5l_fill_2               
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_fill_2 and sg13cmos5l_fill_2 are equivalent.
+
+Circuit 1 cell sg13cmos5l_decap_8 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_decap_8              |Circuit 2: sg13cmos5l_decap_8              
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_decap_8 and sg13cmos5l_decap_8 are equivalent.
+
+Circuit 1 cell sg13cmos5l_mux2_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_mux2_1               |Circuit 2: sg13cmos5l_mux2_1               
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+A0                                         |A0                                         
+A1                                         |A1                                         
+S                                          |S                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_mux2_1 and sg13cmos5l_mux2_1 are equivalent.
+
+Circuit 1 cell sg13cmos5l_a221oi_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_a221oi_1             |Circuit 2: sg13cmos5l_a221oi_1             
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A1                                         |A1                                         
+A2                                         |A2                                         
+B1                                         |B1                                         
+B2                                         |B2                                         
+C1                                         |C1                                         
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_a221oi_1 and sg13cmos5l_a221oi_1 are equivalent.
+
+Cell sg13cmos5l_fill_1 (0) disconnected node: VDD
+Cell sg13cmos5l_fill_1 (0) disconnected node: VSS
+Cell sg13cmos5l_fill_1 (1) disconnected node: VDD
+Cell sg13cmos5l_fill_1 (1) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_fill_1               |Circuit 2: sg13cmos5l_fill_1               
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_fill_1 and sg13cmos5l_fill_1 are equivalent.
+
+Circuit 1 cell sg13cmos5l_tielo is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_tielo                |Circuit 2: sg13cmos5l_tielo                
+-------------------------------------------|-------------------------------------------
+L_LO                                       |L_LO                                       
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_tielo and sg13cmos5l_tielo are equivalent.
+
+Circuit 1 cell sg13cmos5l_decap_4 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_decap_4              |Circuit 2: sg13cmos5l_decap_4              
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_decap_4 and sg13cmos5l_decap_4 are equivalent.
+
+Circuit 1 cell sg13cmos5l_inv_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_inv_1                |Circuit 2: sg13cmos5l_inv_1                
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A                                          |A                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_inv_1 and sg13cmos5l_inv_1 are equivalent.
+
+Circuit 1 cell sg13cmos5l_buf_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_buf_1                |Circuit 2: sg13cmos5l_buf_1                
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+A                                          |A                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_buf_1 and sg13cmos5l_buf_1 are equivalent.
+
+Circuit 1 cell sg13cmos5l_a21oi_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_a21oi_1              |Circuit 2: sg13cmos5l_a21oi_1              
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A1                                         |A1                                         
+A2                                         |A2                                         
+B1                                         |B1                                         
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_a21oi_1 and sg13cmos5l_a21oi_1 are equivalent.
+
+Circuit 1 cell sg13cmos5l_nand2b_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_nand2b_1             |Circuit 2: sg13cmos5l_nand2b_1             
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A_N                                        |A_N                                        
+B                                          |B                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_nand2b_1 and sg13cmos5l_nand2b_1 are equivalent.
+
+Circuit 1 cell sg13cmos5l_nand3b_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_nand3b_1             |Circuit 2: sg13cmos5l_nand3b_1             
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A_N                                        |A_N                                        
+B                                          |B                                          
+C                                          |C                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_nand3b_1 and sg13cmos5l_nand3b_1 are equivalent.
+
+Circuit 1 cell sg13cmos5l_o21ai_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_o21ai_1              |Circuit 2: sg13cmos5l_o21ai_1              
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A1                                         |A1                                         
+A2                                         |A2                                         
+B1                                         |B1                                         
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_o21ai_1 and sg13cmos5l_o21ai_1 are equivalent.
+
+Circuit 1 cell sg13cmos5l_xor2_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_xor2_1               |Circuit 2: sg13cmos5l_xor2_1               
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+A                                          |A                                          
+B                                          |B                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_xor2_1 and sg13cmos5l_xor2_1 are equivalent.
+
+Circuit 1 cell sg13cmos5l_nand2_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_nand2_1              |Circuit 2: sg13cmos5l_nand2_1              
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A                                          |A                                          
+B                                          |B                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_nand2_1 and sg13cmos5l_nand2_1 are equivalent.
+
+Circuit 1 cell sg13cmos5l_nand4_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_nand4_1              |Circuit 2: sg13cmos5l_nand4_1              
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A                                          |A                                          
+B                                          |B                                          
+C                                          |C                                          
+D                                          |D                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_nand4_1 and sg13cmos5l_nand4_1 are equivalent.
+
+Circuit 1 cell sg13cmos5l_nor2_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_nor2_1               |Circuit 2: sg13cmos5l_nor2_1               
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A                                          |A                                          
+B                                          |B                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_nor2_1 and sg13cmos5l_nor2_1 are equivalent.
+
+Circuit 1 cell sg13cmos5l_buf_8 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_buf_8                |Circuit 2: sg13cmos5l_buf_8                
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+A                                          |A                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_buf_8 and sg13cmos5l_buf_8 are equivalent.
+
+Circuit 1 cell sg13cmos5l_a22oi_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_a22oi_1              |Circuit 2: sg13cmos5l_a22oi_1              
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A1                                         |A1                                         
+A2                                         |A2                                         
+B1                                         |B1                                         
+B2                                         |B2                                         
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_a22oi_1 and sg13cmos5l_a22oi_1 are equivalent.
+
+Circuit 1 cell sg13cmos5l_or2_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_or2_1                |Circuit 2: sg13cmos5l_or2_1                
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+A                                          |A                                          
+B                                          |B                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_or2_1 and sg13cmos5l_or2_1 are equivalent.
+
+Circuit 1 cell sg13cmos5l_xnor2_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_xnor2_1              |Circuit 2: sg13cmos5l_xnor2_1              
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A                                          |A                                          
+B                                          |B                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_xnor2_1 and sg13cmos5l_xnor2_1 are equivalent.
+
+Circuit 1 cell sg13cmos5l_a21o_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_a21o_1               |Circuit 2: sg13cmos5l_a21o_1               
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+A1                                         |A1                                         
+A2                                         |A2                                         
+B1                                         |B1                                         
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_a21o_1 and sg13cmos5l_a21o_1 are equivalent.
+
+Circuit 1 cell sg13cmos5l_and2_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_and2_1               |Circuit 2: sg13cmos5l_and2_1               
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+A                                          |A                                          
+B                                          |B                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_and2_1 and sg13cmos5l_and2_1 are equivalent.
+
+Circuit 1 cell sg13cmos5l_nor3_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_nor3_1               |Circuit 2: sg13cmos5l_nor3_1               
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A                                          |A                                          
+B                                          |B                                          
+C                                          |C                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_nor3_1 and sg13cmos5l_nor3_1 are equivalent.
+
+Circuit 1 cell sg13cmos5l_nand3_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_nand3_1              |Circuit 2: sg13cmos5l_nand3_1              
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A                                          |A                                          
+B                                          |B                                          
+C                                          |C                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_nand3_1 and sg13cmos5l_nand3_1 are equivalent.
+
+Circuit 1 cell sg13cmos5l_buf_2 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_buf_2                |Circuit 2: sg13cmos5l_buf_2                
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+A                                          |A                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_buf_2 and sg13cmos5l_buf_2 are equivalent.
+
+Circuit 1 cell sg13cmos5l_nor4_2 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_nor4_2               |Circuit 2: sg13cmos5l_nor4_2               
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A                                          |A                                          
+B                                          |B                                          
+C                                          |C                                          
+D                                          |D                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_nor4_2 and sg13cmos5l_nor4_2 are equivalent.
+
+Circuit 1 cell sg13cmos5l_nor2b_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_nor2b_1              |Circuit 2: sg13cmos5l_nor2b_1              
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A                                          |A                                          
+B_N                                        |B_N                                        
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_nor2b_1 and sg13cmos5l_nor2b_1 are equivalent.
+
+Circuit 1 cell sg13cmos5l_and4_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_and4_1               |Circuit 2: sg13cmos5l_and4_1               
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+A                                          |A                                          
+B                                          |B                                          
+C                                          |C                                          
+D                                          |D                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_and4_1 and sg13cmos5l_and4_1 are equivalent.
+
+Circuit 1 cell sg13cmos5l_or4_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_or4_1                |Circuit 2: sg13cmos5l_or4_1                
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+A                                          |A                                          
+B                                          |B                                          
+C                                          |C                                          
+D                                          |D                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_or4_1 and sg13cmos5l_or4_1 are equivalent.
+
+Circuit 1 cell sg13cmos5l_or3_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_or3_1                |Circuit 2: sg13cmos5l_or3_1                
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+A                                          |A                                          
+B                                          |B                                          
+C                                          |C                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_or3_1 and sg13cmos5l_or3_1 are equivalent.
+
+Circuit 1 cell sg13cmos5l_a21o_2 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_a21o_2               |Circuit 2: sg13cmos5l_a21o_2               
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+A1                                         |A1                                         
+A2                                         |A2                                         
+B1                                         |B1                                         
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_a21o_2 and sg13cmos5l_a21o_2 are equivalent.
+
+Circuit 1 cell sg13cmos5l_mux2_2 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_mux2_2               |Circuit 2: sg13cmos5l_mux2_2               
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+A0                                         |A0                                         
+A1                                         |A1                                         
+S                                          |S                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_mux2_2 and sg13cmos5l_mux2_2 are equivalent.
+
+Circuit 1 cell sg13cmos5l_or2_2 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_or2_2                |Circuit 2: sg13cmos5l_or2_2                
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+A                                          |A                                          
+B                                          |B                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_or2_2 and sg13cmos5l_or2_2 are equivalent.
+
+Circuit 1 cell sg13cmos5l_buf_4 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_buf_4                |Circuit 2: sg13cmos5l_buf_4                
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+A                                          |A                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_buf_4 and sg13cmos5l_buf_4 are equivalent.
+
+Circuit 1 cell sg13cmos5l_and3_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_and3_1               |Circuit 2: sg13cmos5l_and3_1               
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+A                                          |A                                          
+B                                          |B                                          
+C                                          |C                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_and3_1 and sg13cmos5l_and3_1 are equivalent.
+
+Circuit 1 cell sg13cmos5l_buf_16 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_buf_16               |Circuit 2: sg13cmos5l_buf_16               
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+A                                          |A                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_buf_16 and sg13cmos5l_buf_16 are equivalent.
+
+Circuit 1 cell sg13cmos5l_and4_2 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13cmos5l_and4_2               |Circuit 2: sg13cmos5l_and4_2               
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+A                                          |A                                          
+B                                          |B                                          
+C                                          |C                                          
+D                                          |D                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13cmos5l_and4_2 and sg13cmos5l_and4_2 are equivalent.
+
+Cell tt_um_dharmjasnai_alu (0) disconnected node: clk
+Cell tt_um_dharmjasnai_alu (0) disconnected node: ena
+Cell tt_um_dharmjasnai_alu (0) disconnected node: rst_n
+Cell tt_um_dharmjasnai_alu (0) disconnected node: uio_in[3]
+Cell tt_um_dharmjasnai_alu (0) disconnected node: uio_in[4]
+Cell tt_um_dharmjasnai_alu (0) disconnected node: uio_in[5]
+Cell tt_um_dharmjasnai_alu (0) disconnected node: uio_in[6]
+Cell tt_um_dharmjasnai_alu (0) disconnected node: uio_in[7]
+Cell tt_um_dharmjasnai_alu (1) disconnected node: clk
+Cell tt_um_dharmjasnai_alu (1) disconnected node: ena
+Cell tt_um_dharmjasnai_alu (1) disconnected node: rst_n
+Cell tt_um_dharmjasnai_alu (1) disconnected node: uio_in[7]
+Cell tt_um_dharmjasnai_alu (1) disconnected node: uio_in[6]
+Cell tt_um_dharmjasnai_alu (1) disconnected node: uio_in[5]
+Cell tt_um_dharmjasnai_alu (1) disconnected node: uio_in[4]
+Cell tt_um_dharmjasnai_alu (1) disconnected node: uio_in[3]
+Class tt_um_dharmjasnai_alu (0):  Merged 2281 parallel devices.
+Class tt_um_dharmjasnai_alu (1):  Merged 2281 parallel devices.
+Cell tt_um_dharmjasnai_alu (0) disconnected node: clk
+Cell tt_um_dharmjasnai_alu (0) disconnected node: ena
+Cell tt_um_dharmjasnai_alu (0) disconnected node: rst_n
+Cell tt_um_dharmjasnai_alu (0) disconnected node: uio_in[3]
+Cell tt_um_dharmjasnai_alu (0) disconnected node: uio_in[4]
+Cell tt_um_dharmjasnai_alu (0) disconnected node: uio_in[5]
+Cell tt_um_dharmjasnai_alu (0) disconnected node: uio_in[6]
+Cell tt_um_dharmjasnai_alu (0) disconnected node: uio_in[7]
+Cell tt_um_dharmjasnai_alu (1) disconnected node: clk
+Cell tt_um_dharmjasnai_alu (1) disconnected node: ena
+Cell tt_um_dharmjasnai_alu (1) disconnected node: rst_n
+Cell tt_um_dharmjasnai_alu (1) disconnected node: uio_in[7]
+Cell tt_um_dharmjasnai_alu (1) disconnected node: uio_in[6]
+Cell tt_um_dharmjasnai_alu (1) disconnected node: uio_in[5]
+Cell tt_um_dharmjasnai_alu (1) disconnected node: uio_in[4]
+Cell tt_um_dharmjasnai_alu (1) disconnected node: uio_in[3]
+Subcircuit summary:
+Circuit 1: tt_um_dharmjasnai_alu           |Circuit 2: tt_um_dharmjasnai_alu           
+-------------------------------------------|-------------------------------------------
+sg13cmos5l_fill_2 (79->1)                  |sg13cmos5l_fill_2 (79->1)                  
+sg13cmos5l_decap_8 (2077->1)               |sg13cmos5l_decap_8 (2077->1)               
+sg13cmos5l_mux2_1 (4)                      |sg13cmos5l_mux2_1 (4)                      
+sg13cmos5l_a221oi_1 (2)                    |sg13cmos5l_a221oi_1 (2)                    
+sg13cmos5l_fill_1 (73->1)                  |sg13cmos5l_fill_1 (73->1)                  
+sg13cmos5l_tielo (17)                      |sg13cmos5l_tielo (17)                      
+sg13cmos5l_decap_4 (56->1)                 |sg13cmos5l_decap_4 (56->1)                 
+sg13cmos5l_inv_1 (8)                       |sg13cmos5l_inv_1 (8)                       
+sg13cmos5l_buf_1 (20)                      |sg13cmos5l_buf_1 (20)                      
+sg13cmos5l_a21oi_1 (11)                    |sg13cmos5l_a21oi_1 (11)                    
+sg13cmos5l_nand2b_1 (8)                    |sg13cmos5l_nand2b_1 (8)                    
+sg13cmos5l_nand3b_1 (2)                    |sg13cmos5l_nand3b_1 (2)                    
+sg13cmos5l_o21ai_1 (9)                     |sg13cmos5l_o21ai_1 (9)                     
+sg13cmos5l_xor2_1 (3)                      |sg13cmos5l_xor2_1 (3)                      
+sg13cmos5l_nand2_1 (8)                     |sg13cmos5l_nand2_1 (8)                     
+sg13cmos5l_nand4_1 (5)                     |sg13cmos5l_nand4_1 (5)                     
+sg13cmos5l_nor2_1 (13)                     |sg13cmos5l_nor2_1 (13)                     
+sg13cmos5l_buf_8 (5)                       |sg13cmos5l_buf_8 (5)                       
+sg13cmos5l_a22oi_1 (9)                     |sg13cmos5l_a22oi_1 (9)                     
+sg13cmos5l_or2_1 (5)                       |sg13cmos5l_or2_1 (5)                       
+sg13cmos5l_xnor2_1 (2)                     |sg13cmos5l_xnor2_1 (2)                     
+sg13cmos5l_a21o_1 (4)                      |sg13cmos5l_a21o_1 (4)                      
+sg13cmos5l_and2_1 (8)                      |sg13cmos5l_and2_1 (8)                      
+sg13cmos5l_nor3_1 (7)                      |sg13cmos5l_nor3_1 (7)                      
+sg13cmos5l_nand3_1 (4)                     |sg13cmos5l_nand3_1 (4)                     
+sg13cmos5l_buf_2 (3)                       |sg13cmos5l_buf_2 (3)                       
+sg13cmos5l_nor4_2 (2)                      |sg13cmos5l_nor4_2 (2)                      
+sg13cmos5l_nor2b_1 (2)                     |sg13cmos5l_nor2b_1 (2)                     
+sg13cmos5l_and4_1 (1)                      |sg13cmos5l_and4_1 (1)                      
+sg13cmos5l_or4_1 (2)                       |sg13cmos5l_or4_1 (2)                       
+sg13cmos5l_or3_1 (1)                       |sg13cmos5l_or3_1 (1)                       
+sg13cmos5l_a21o_2 (1)                      |sg13cmos5l_a21o_2 (1)                      
+sg13cmos5l_mux2_2 (1)                      |sg13cmos5l_mux2_2 (1)                      
+sg13cmos5l_or2_2 (1)                       |sg13cmos5l_or2_2 (1)                       
+sg13cmos5l_buf_4 (1)                       |sg13cmos5l_buf_4 (1)                       
+sg13cmos5l_and3_1 (1)                      |sg13cmos5l_and3_1 (1)                      
+sg13cmos5l_buf_16 (1)                      |sg13cmos5l_buf_16 (1)                      
+sg13cmos5l_and4_2 (1)                      |sg13cmos5l_and4_2 (1)                      
+Number of devices: 176                     |Number of devices: 176                     
+Number of nets: 185                        |Number of nets: 185                        
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: tt_um_dharmjasnai_alu           |Circuit 2: tt_um_dharmjasnai_alu           
+-------------------------------------------|-------------------------------------------
+uo_out[1]                                  |uo_out[1]                                  
+uio_in[0]                                  |uio_in[0]                                  
+ui_in[7]                                   |ui_in[7]                                   
+uio_in[2]                                  |uio_in[2]                                  
+uo_out[3]                                  |uo_out[3]                                  
+ui_in[1]                                   |ui_in[1]                                   
+uo_out[4]                                  |uo_out[4]                                  
+uo_out[5]                                  |uo_out[5]                                  
+uo_out[6]                                  |uo_out[6]                                  
+ui_in[0]                                   |ui_in[0]                                   
+ui_in[2]                                   |ui_in[2]                                   
+ui_in[4]                                   |ui_in[4]                                   
+ui_in[5]                                   |ui_in[5]                                   
+ui_in[3]                                   |ui_in[3]                                   
+uio_in[1]                                  |uio_in[1]                                  
+ui_in[6]                                   |ui_in[6]                                   
+uio_oe[0]                                  |uio_oe[0]                                  
+uio_oe[1]                                  |uio_oe[1]                                  
+uio_oe[2]                                  |uio_oe[2]                                  
+uio_oe[3]                                  |uio_oe[3]                                  
+uio_oe[4]                                  |uio_oe[4]                                  
+uio_oe[5]                                  |uio_oe[5]                                  
+uio_oe[6]                                  |uio_oe[6]                                  
+uio_oe[7]                                  |uio_oe[7]                                  
+uio_out[0]                                 |uio_out[0]                                 
+uio_out[1]                                 |uio_out[1]                                 
+uio_out[2]                                 |uio_out[2]                                 
+uio_out[3]                                 |uio_out[3]                                 
+uio_out[4]                                 |uio_out[4]                                 
+uio_out[5]                                 |uio_out[5]                                 
+uio_out[6]                                 |uio_out[6]                                 
+uio_out[7]                                 |uio_out[7]                                 
+uo_out[7]                                  |uo_out[7]                                  
+uo_out[0]                                  |uo_out[0]                                  
+uo_out[2]                                  |uo_out[2]                                  
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+clk                                        |clk                                        
+ena                                        |ena                                        
+rst_n                                      |rst_n                                      
+uio_in[3]                                  |uio_in[3]                                  
+uio_in[4]                                  |uio_in[4]                                  
+uio_in[5]                                  |uio_in[5]                                  
+uio_in[6]                                  |uio_in[6]                                  
+uio_in[7]                                  |uio_in[7]                                  
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes tt_um_dharmjasnai_alu and tt_um_dharmjasnai_alu are equivalent.
+
+The following subcircuits were treated as black boxes,
+and their contents were not compared:
+  Circuit (1): sg13cmos5l_decap_8 sg13cmos5l_mux2_1 sg13cmos5l_a221oi_1 sg13cmos5l_tielo sg13cmos5l_decap_4 sg13cmos5l_inv_1 sg13cmos5l_buf_1 sg13cmos5l_a21oi_1 sg13cmos5l_nand2b_1 sg13cmos5l_nand3b_1 sg13cmos5l_o21ai_1 sg13cmos5l_xor2_1 sg13cmos5l_nand2_1 sg13cmos5l_nand4_1 sg13cmos5l_nor2_1 sg13cmos5l_buf_8 sg13cmos5l_a22oi_1 sg13cmos5l_or2_1 sg13cmos5l_xnor2_1 sg13cmos5l_a21o_1 sg13cmos5l_and2_1 sg13cmos5l_nor3_1 sg13cmos5l_nand3_1 sg13cmos5l_buf_2 sg13cmos5l_nor4_2 sg13cmos5l_nor2b_1 sg13cmos5l_and4_1 sg13cmos5l_or4_1 sg13cmos5l_or3_1 sg13cmos5l_a21o_2 sg13cmos5l_mux2_2 sg13cmos5l_or2_2 sg13cmos5l_buf_4 sg13cmos5l_and3_1 sg13cmos5l_buf_16 sg13cmos5l_and4_2
+
+Final result: Circuits match uniquely.
+.
